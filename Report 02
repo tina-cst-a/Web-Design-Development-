@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Information Table</title>
+    <style>
+        table { width: 100%; border-collapse: collapse; font-family: Arial; }
+        th, td { border: 1px solid black; padding: 10px; text-align: left; }
+        th { background-color: #f2f2f2; }
+    </style>
+</head>
+<body>
+    <h2>Student Information</h2>
+    <table>
+        <tr>
+            <th>Roll</th>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Semester</th>
+        </tr>
+        <tr>
+            <td>101</td>
+            <td>Rahim Ahmed</td>
+            <td>CST</td>
+            <td>4th</td>
+        </tr>
+        <tr>
+            <td>102</td>
+            <td>Karim Hasan</td>
+            <td>CST</td>
+            <td>4th</td>
+        </tr>
+    </table>
+</body>
+</html>
