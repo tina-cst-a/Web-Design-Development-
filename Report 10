@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Calculator</title>
+    <style>
+        .calc { width: 200px; margin: 20px auto; padding: 15px; border: 2px solid #333; text-align: center; font-family: Arial; }
+        input { width: 92%; height: 35px; margin-bottom: 10px; text-align: right; font-size: 18px; }
+        button { width: 42px; height: 38px; margin: 2px; font-size: 16px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="calc">
+        <input id="res" readonly>
+        <button onclick="res.value+='7'">7</button><button onclick="res.value+='8'">8</button><button onclick="res.value+='9'">9</button><button onclick="res.value+='+'">+</button><br>
+        <button onclick="res.value+='4'">4</button><button onclick="res.value+='5'">5</button><button onclick="res.value+='6'">6</button><button onclick="res.value+='-'">-</button><br>
+        <button onclick="res.value+='1'">1</button><button onclick="res.value+='2'">2</button><button onclick="res.value+='3'">3</button><button onclick="res.value+='*'">*</button><br>
+        <button onclick="res.value=''">C</button><button onclick="res.value+='0'">0</button><button onclick="res.value=eval(res.value)">=</button><button onclick="res.value+='/'">/</button>
+    </div>
+</body>
+</html>
