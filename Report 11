@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>To-Do List</title>
+    <style>
+        body { font-family: Arial; width: 300px; margin: 20px auto; }
+        input { padding: 8px; width: 70%; }
+        button { padding: 8px 12px; background: #007BFF; color: white; border: none; }
+        ul { padding-left: 20px; margin-top: 15px; }
+    </style>
+</head>
+<body>
+    <h2>My To-Do List</h2>
+    <input id="task" placeholder="Enter a task">
+    <button onclick="addTask()">Add</button>
+    <ul id="list"></ul>
+    <script>
+        const list = document.getElementById('list');
+        list.innerHTML = localStorage.getItem('tasks') || '<li>Complete Web Design Lab</li>';
+        function addTask() {
+            const val = document.getElementById('task').value;
+            if(val) {
+                list.innerHTML += `<li>${val}</li>`;
+                localStorage.setItem('tasks', list.innerHTML);
+                document.getElementById('task').value = '';
+            }
+        }
+    </script>
+</body>
+</html>
