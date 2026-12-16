@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Responsive Image Gallery</title>
+    <style>
+        body { font-family: Arial; text-align: center; }
+        .gallery { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; padding: 10px; }
+        .box { width: 180px; height: 120px; border: 2px solid #333; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 18px; }
+    </style>
+</head>
+<body>
+    <h2>Responsive Image Gallery</h2>
+    <div class="gallery">
+        <div class="box" style="background:#007BFF;">Image 1</div>
+        <div class="box" style="background:#28a745;">Image 2</div>
+        <div class="box" style="background:#dc3545;">Image 3</div>
+        <div class="box" style="background:#fd7e14;">Image 4</div>
+    </div>
+</body>
+</html>
